@@ -1,0 +1,9 @@
+{
+  "name": "NontonKuy 4",
+  "description": "⚡ Multiple Repository",
+  "iconUrl": "https://i.ibb.co.com/0yZFqT6L/streamways-logo.jpg",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/sevouz/My-CloudStream-Plugins/builds/plugins.json"
+  ]
+}
