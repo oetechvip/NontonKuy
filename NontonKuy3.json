@@ -1,0 +1,9 @@
+{
+  "name": "NontonKuy 3",
+  "description": "🌐 Movie Repository",
+  "iconUrl": "https://i.ibb.co.com/7dP8K70L/v-Bw-GL-x0-400x400.jpg",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/plugins.json"
+  ]
+}
