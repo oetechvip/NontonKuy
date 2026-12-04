@@ -1,0 +1,9 @@
+{
+  "name": "NontonKuy 5",
+  "description": "📽 More Repository",
+  "iconUrl": "https://i.ibb.co.com/fVJ4GTrv/JLBi-JBMIfod9-Kk-GPPg-Cxaqey-Nkv-Ar-Xg-JW2k3-Xr-g-Qud-IWJEwh-Ek-WHb74-Mq-Sr-XZ7220fx-Mf-OR7gnryp1jhy8-EF.png",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/plugins.json"
+  ]
+}
