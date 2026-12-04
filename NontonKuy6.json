@@ -1,0 +1,9 @@
+{
+  "name": "NontonKuy 6",
+  "description": "🌍 All in One Repository",
+  "iconUrl": "https://i.ibb.co.com/KxkZ1XqF/images-86.png",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/admknight/CloudstreamExtensions/refs/heads/builds/plugins.json"
+  ]
+}
