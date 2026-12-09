@@ -1,0 +1,9 @@
+{
+  "name": "NontonKuy 7",
+  "description": "🚀 Remix Repository",
+  "iconUrl": "https://i.ibb.co.com/KxkZ1XqF/images-86.png",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/paranparanjare-bot/ndeleng/main/repo.json"
+  ]
+}
