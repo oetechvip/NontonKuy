@@ -1,0 +1,9 @@
+{
+  "name": "NontonKuy 8",
+  "description": "⏩ Next Repository",
+  "iconUrl": "https://i.ibb.co.com/zWGDjcNn/movie-7328179-1280.webp",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/paranparanjare-bot/ndeleng/main/plugins.json"
+  ]
+}
