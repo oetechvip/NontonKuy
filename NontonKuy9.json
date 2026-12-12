@@ -1,0 +1,9 @@
+{
+  "name": "NontonKuy 9",
+  "description": "🇬🇧 Hollywood Repository",
+  "iconUrl": "https://i.ibb.co.com/TxkwhZ8Y/logo-rol-film-hollywood-1112146-301.webp",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/IstarVin/cloudstream-extensions-istarvin/refs/heads/builds/plugins.json"
+  ]
+}
