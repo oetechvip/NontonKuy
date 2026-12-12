@@ -1,0 +1,9 @@
+{
+  "name": "NontonKuy 11",
+  "description": "❄ Anime Repository",
+  "iconUrl": "https://i.ibb.co.com/FLtdPP9p/1797051770625.jpg",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/HatsuneMikuUwU/AnimeX/refs/heads/master/repo.json"
+  ]
+}
