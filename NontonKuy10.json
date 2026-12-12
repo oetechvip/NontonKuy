@@ -1,0 +1,9 @@
+{
+  "name": "NontonKuy 10",
+  "description": "🇮🇳 Bollywood Repository",
+  "iconUrl": "https://i.ibb.co.com/PzNKGmX1/bollywood-themed-decorative-artwork-23-2152017401.jpg",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/TheSMandal/zayn-play-repo/main/plugins.json"
+  ]
+}
