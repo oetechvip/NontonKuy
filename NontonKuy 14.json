@@ -1,0 +1,9 @@
+{
+  "name": "NontonKuy 14",
+  "description": "🇮🇩 Indonesia Repository",
+  "manifestVersion": 1,
+  "iconUrl": "https://i.ibb.co.com/J90ZStv/20261221-113942.png",
+  "pluginLists": [
+    "https://raw.githubusercontent.com/gvisionXcloudstream/bayustecu/refs/heads/main/sumber.json"
+  ]
+}
