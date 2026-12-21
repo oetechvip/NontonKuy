@@ -1,0 +1,9 @@
+{
+  "name": "NontonKuy TMDb",
+  "description": "💰 TMDb Repository",
+  "iconUrl": "https://i.ibb.co.com/G46K3NFn/images-96.png",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/streamcraftlabs/cloudstream-plugin/builds/plugins.json"
+  ]
+}
