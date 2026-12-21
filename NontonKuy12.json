@@ -1,9 +1,9 @@
 {
   "name": "NontonKuy 12",
-  "description": "👑 OTT Repository",
-  "iconUrl": "https://i.ibb.co.com/23b7gQtN/20261221-081222.jpg",
+  "description": "🇮🇩 Lokal Repository",
+  "iconUrl": "https://i.ibb.co.com/zHPLKjTV/t-PCX1-MMGr-Fnz-IGXQYNm-A-Ovdh7-Wwf-Xi-Ng-x-QGRfkq-F9r-QYr9g3o-Nhejdf-Pqm-Ejzb-Zenixiv19t2d-Wrn5g4.png",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/TheSMandal/ott-blast/builds/plugins.json"
+    "https://raw.githubusercontent.com/TheAlyss/cloudstream-AlyssRepo/builds/plugins.json"
   ]
 }
