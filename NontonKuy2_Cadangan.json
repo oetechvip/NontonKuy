@@ -1,0 +1,9 @@
+{
+  "name": "NontonKuy 2 (Cadangan)",
+  "description": "🇮🇩 Indo Repository 3",
+  "iconUrl": "https://i.ibb.co.com/Sw4JBNP9/20261125-161902.png",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/rigaz29/cloudstream-sub-indo/builds/plugins.json"
+  ]
+}
