@@ -1,0 +1,9 @@
+{
+  "name": "NontonKuy 12",
+  "description": "👑 OTT Repository",
+  "iconUrl": "https://i.ibb.co.com/23b7gQtN/20261221-081222.jpg",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/TheSMandal/ott-blast/builds/plugins.json"
+  ]
+}
