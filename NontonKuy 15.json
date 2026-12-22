@@ -1,0 +1,9 @@
+{
+  "name": "NontonKuy 15",
+  "description": "🧬 FlixVerse Repository",
+  "manifestVersion": 1,
+  "iconUrl": "https://i.ibb.co.com/TMnyHWky/images-97.jpg",
+  "pluginLists": [
+    "https://raw.githubusercontent.com/senkuboy0-cyber/FlixVerse/builds/plugins.json"
+  ]
+}
