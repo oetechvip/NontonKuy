@@ -1,0 +1,9 @@
+{
+  "name": "NontonKuy 16",
+  "description": "🇮🇩 Indonesia Repository",
+  "manifestVersion": 1,
+  "iconUrl": "https://i.ibb.co.com/J90ZStv/20261221-113942.png",
+  "pluginLists": [
+    "https://raw.githubusercontent.com/troublescope/PagerPlugin/builds/plugins.json"
+  ]
+}
